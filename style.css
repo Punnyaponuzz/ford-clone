@@ -1,0 +1,621 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 50px;
+    background-color:transparent;
+    cursor: pointer;
+    color:black;
+    transition:0.3s;
+    position:fixed;
+    z-index: 1000px;
+    width:100%;
+    
+   
+}
+nav:hover{
+    background-color:white;
+    color:black;
+}
+ul{
+    display: flex;
+    list-style:none;
+    gap:30px;
+}
+li{
+    cursor: pointer;
+    color:black;
+}
+li:hover{
+    cursor: pointer;
+    transition:0.3s;
+    color:brown;
+}
+.logo{
+    font-size: 18px;
+    display: flex;
+    gap:20px;
+}
+
+.list{
+    display: flex;
+    gap:20px;
+    font-size: 25px;
+    font-family:"Open Sans", sans-sersize ;
+
+
+}
+.ford{
+    border: 3px solid white;
+    border-radius: 100%;
+    padding: 8px 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: midnightblue;
+    color: azure;
+    font-family:"Open Sans", sans-serif;
+    font-size: 10px;
+    
+}
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap');
+.slider{
+    position:relative;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+}
+.slider img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+   
+}
+.prev, .next{
+    position: absolute;
+    top:50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0,5);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 25px;
+    cursor: pointer;
+}
+.prev{
+    left:20px;
+}
+
+.next{
+    right:20px;
+}
+.text{
+    font-family:"Open Sans", sans-sersize  ;
+    color: black;
+    font-size: 30px;
+    padding:50px;
+}
+p{
+    font-size: 20px
+}
+.cars{
+    font-family: "Open Sans", sans-sersize;
+    font-size:20px;
+}
+.box1{
+    padding:10px;
+    margin:50px;
+    align-items: center;
+    background-color:lightgray;
+    width: 450px;
+    height: 500px;
+
+}
+.img1{
+    background-color:white;
+    align-items: center;
+    display: flex;
+    width:200x;
+    display: flex;
+    justify-content: center;
+    padding: center;
+}
+.sen{
+    font-family: "Open Sans", sans-sersize;
+    font-size: 20px;
+}
+h2{
+    font-size: 15px;
+    color:gray
+}
+/* button{
+    border-radius: 50px;
+    background-color: blue;
+    font-size:15px;
+    padding:10px;
+    display:inline
+
+} */
+a{
+    font-size: 15px;
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.boxes{
+    display:inline-flex;
+    justify-content: space-between;
+    
+}
+.box2{
+    padding:10px;
+    margin:50px;
+    align-items: center;
+    background-color:lightgray;
+    width: 450px;
+    height: 500px;
+}
+.img2{
+    background-color:white;
+    align-items: center;
+    display: flex;
+    width:200x;
+    display: flex;
+    justify-content: center;
+    padding: center;
+}
+.label{
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    color: dimgray;
+}
+.jd{
+    font-family:"Open Sans", sans-sersize;
+    font-size:18px;
+}
+.new{
+    font-size: 40px;
+    font-family:"Open Sans", sans-sersize;
+}
+.Power{
+    padding:50px;
+    
+}
+.trucks{
+    display:inline-flex;
+    justify-content:center;
+    gap: 90px;
+    margin: 40px auto;
+    padding: 50px;
+    
+    
+}
+.truck1{
+    width: 350px;
+    border:1px solid #ddd;
+    border-radius: 10px;
+    /* padding: 20px; */
+    text-align: center;
+    height:450px;
+    overflow: hidden;
+    position: relative;
+    
+    
+}
+.truck2{
+    width: 350px;
+    border:1px solid #ddd;
+    border-radius: 10px;
+    /* padding: 20px; */
+    text-align: center;
+    height:450px;
+    overflow: hidden;
+}
+.truck3{
+    width: 350px;
+    border:1px solid #ddd;
+    border-radius: 10px;
+    /* padding: 20px; */
+    text-align: center;
+    height:450px;
+    overflow: hidden;
+    
+}
+.truck1 img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    position: relative;
+
+}
+.truck2 img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.truck3 img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.official{
+    display: inline-flex;
+    padding:30px;
+    background-color:dodgerblue;
+    gap:20px;
+}
+.america img{
+    height: 820px;
+}
+.find{
+    padding: 30px;
+}
+.explore{
+    font-family: "Open Sans", sans-sersize;
+    font-size: 20px;
+    color: gray
+}
+.your{
+    font-family:"Open Sans", sans-sersize;
+    font-size: 40px;
+}
+.van{
+    display: inline-flex;
+    background-color: white;
+    padding:30px;
+    gap:20px;
+    
+}
+.van img{
+    height: 650px;
+    border-radius: 20px;
+}
+.motor{
+    display: inline-flex;
+    padding:30px;
+    background-color:white;
+    gap:20px;
+}
+.motor2 img{
+    height: 450px;
+}
+.motor3 img{
+    height: 450px;
+}
+.Tech{
+    font:"Open Sans", sans-sersize;
+    font-size: 20px;
+    color: gray;
+}
+.create{
+    font-family:"Open Sans", sans-sersize;
+    font-size: 50px;
+}
+.head{
+    padding: 25px;
+}
+.menu{
+    display: inline-flex;
+    gap:20px;
+    padding: 20px;
+    cursor: pointer;
+    color: gray;
+    
+    
+}
+.menu hover{
+    cursor: pointer;
+    color:black
+}
+.images{
+    display: inline-flex;
+    padding: 20px;
+    gap:20px;
+  
+}
+.images img{
+    height: 800px;
+    width: 1000px;
+    border-radius: 20px;
+}
+.button{
+    padding:40px;
+}
+button{
+    background-color: white;
+    border-radius: 50px;
+    padding: 10px;
+    color: blue;
+
+}
+.buy{
+    padding: 40px;
+}
+.buying{
+    font-family:"Open Sans", sans-sersize;
+    font-size: 20px;
+    color: gray;
+}
+.quote{
+    font-family: "Open Sans", sans-sersize;
+    font-size: 40px;
+}
+.banner{
+    background-color: dodgerblue;
+    width: 100%;
+    height: 250px;
+    padding: 40px;
+    border-radius: 20px;
+    align-items: center;
+}
+.price{
+    color: white;
+    font-size: 40px;
+}
+.per{
+    font-size: 30px;
+    color: white;
+}
+.my{
+    color: black;
+}
+.deal img{
+    height: 300px;
+    width: 1500px;
+}
+.Experience{
+   height: 500px;
+    width: 500px;
+   padding: 50px;
+   /* background-color: blueviolet; */
+}
+a{
+    color: gray;
+    font-size:20px;
+}
+.p{
+    font-size: 15px;
+    font-family:  "Open Sans", sans-sersize;
+
+}
+.row{
+   display: inline-flex;
+   gap:20px;
+}
+.photos img{
+    height: 500px;
+    width: 1000px;
+}
+.photos{
+    display: inline-flex;
+}
+.owner{
+    cursor: pointer;
+}
+.carb{
+    padding: 20px;
+}
+.carb img{
+    height:400px;
+    width:1500px;
+}
+/* .chase{
+    padding: 20px;;
+} */
+.chase img{
+    height: 600px;
+    width:1500px;
+}
+.black{
+    background-color: black;
+    padding: 30px;
+    height: 1000px;
+}
+.spot{
+    font-size: 20px;
+    font-family: "Open Sans", sans-sersize; 
+    color: white;
+}
+.picture{
+    font-size: 40px;
+    font-family: "Open Sans", sans-sersize; 
+    color: white;
+}
+.carbox img{
+    height: 700px;
+    width: 1300px;
+}
+.carbox{
+    padding: 50px;
+}
+
+
+.updates{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 70px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.update-left{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.mail{
+    font-size: 45px;
+    color: #00274c;
+}
+
+.update-text h2{
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.update-text p{
+    font-size: 18px;
+    color: #666;
+}
+
+.arrow{
+    font-size: 35px;
+    cursor: pointer;
+    color: #333;
+}
+
+.disclosure{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    border-top:1px solid #ddd;
+    border-bottom:1px solid #ddd;
+}
+
+.disclosure h2{
+    font-size:32px;
+    font-weight:400;
+}
+
+.disclosure span{
+    font-size:35px;
+    cursor:pointer;
+}
+
+.footer-search{
+    padding:25px 50px;
+}
+
+.footer-search input{
+    width:280px;
+    padding:12px 20px;
+    border:1px solid #999;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.quick-links{
+    display:flex;
+    justify-content:flex-end;
+    gap:40px;
+    padding:0 50px 30px;
+}
+
+.quick-links a{
+    text-decoration:none;
+    color:#333;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    padding:40px 50px;
+    flex-wrap:wrap;
+}
+
+.column{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.column h3{
+    margin-bottom:15px;
+}
+
+.column a{
+    text-decoration:none;
+    color:#555;
+    font-size:15px;
+}
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.footer-section{
+    width:90%;
+    margin:50px auto;
+}
+
+.footer-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:25px 0;
+}
+
+.footer-item i{
+    font-size:28px;
+    color:#4a4a4a;
+}
+
+.footer-item a{
+    text-decoration:none;
+    color:#4a4a4a;
+    font-size:22px;
+    font-weight:500;
+}
+
+.footer-item a:hover{
+    color:#0072ce;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #d9d9d9;
+}   
+
+
+
+.follow-ford{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    padding:30px 0;
+    border-top:1px solid #d9d9d9;
+    border-bottom:1px solid #d9d9d9;
+}
+
+.follow-ford h3{
+    font-size:18px;
+    color:#4a4a4a;
+    font-weight:600;
+    margin:0;
+}
+
+.social-icons{
+    display:flex;
+    gap:25px;
+}
+
+.social-icons a{
+    color:#0a2b66;
+    font-size:34px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:#0072ce;
+    transform:scale(1.1);
+}
